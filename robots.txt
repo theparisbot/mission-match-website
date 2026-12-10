@@ -1,0 +1,4 @@
+# Before launch: keep search engines off the splash and the hidden site.
+# scripts/launch.mjs replaces this file at launch.
+User-agent: *
+Disallow: /
